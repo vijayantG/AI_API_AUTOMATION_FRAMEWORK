@@ -1,0 +1,20 @@
+{
+  "valid_request": {
+    "inputs": "Clinical trial report documenting patient outcomes.",
+    "parameters": {
+      "candidate_labels": ["Clinical", "Finance", "Legal"]
+    }
+  },
+  "financial_document": {
+    "inputs": "Q3 financial results show revenue increase of 15% YoY with strong EBITDA margins.",
+    "parameters": {
+      "candidate_labels": ["Clinical", "Finance", "Legal"]
+    }
+  },
+  "legal_document": {
+    "inputs": "Contractual agreement between parties outlines terms and conditions for service delivery.",
+    "parameters": {
+      "candidate_labels": ["Clinical", "Finance", "Legal"]
+    }
+  }
+}

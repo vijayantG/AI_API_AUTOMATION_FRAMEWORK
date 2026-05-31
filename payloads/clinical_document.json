@@ -1,0 +1,10 @@
+{
+  "inputs": "Patient clinical trial report with adverse effects observed. The patient experienced fever, headache, and mild rash during week 2 of the study. All symptoms resolved within 48 hours. No serious adverse events reported.",
+  "parameters": {
+    "candidate_labels": [
+      "Clinical",
+      "Finance",
+      "Legal"
+    ]
+  }
+}

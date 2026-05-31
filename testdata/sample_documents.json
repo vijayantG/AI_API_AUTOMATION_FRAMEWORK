@@ -1,0 +1,20 @@
+{
+  "sample_clinical_note": {
+    "document_text": "Patient is a 45-year-old male presenting with persistent cough for 2 weeks. Vital signs: BP 120/80, HR 72, RR 16. Chest X-ray shows no abnormalities. Prescribed cough suppressant and scheduled follow-up in 1 week.",
+    "document_type": "clinical_note",
+    "metadata": {
+      "patient_id": "PAT002",
+      "date_created": "2024-05-27",
+      "facility": "Central Medical Center"
+    }
+  },
+  "sample_lab_report": {
+    "document_text": "Lab Results: Blood count - RBC 4.8M, WBC 7.2K, Platelets 250K. Chemistry panel normal. No abnormalities detected.",
+    "document_type": "lab_report",
+    "metadata": {
+      "patient_id": "PAT003",
+      "date_created": "2024-05-27",
+      "facility": "Lab Services"
+    }
+  }
+}

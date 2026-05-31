@@ -1,0 +1,10 @@
+{
+  "inputs": null,
+  "parameters": {
+    "candidate_labels": [
+      "Clinical",
+      "Finance",
+      "Legal"
+    ]
+  }
+}
